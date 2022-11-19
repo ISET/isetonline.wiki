@@ -14,4 +14,7 @@ Currently isetonline uses a multi-tier architecture:
 * It allows the user to scroll through, sort, and filter sensorImages by parameter
 * The user can also see the effects of bracket and burst capture.
 * The user can also download the raw OI data, sensor info, or sensorImage data
-###
+### FUTURE
+* Using Express framework, access pre-compiled pieces of ISET code to allow users to experiment
+* If we need to scale tie in mongodb
+
