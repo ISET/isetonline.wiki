@@ -1,0 +1,12 @@
+* Make sure and add /data to the needed files
+* Temperamental about runt efforts, and doesn't tell you what files need cleanup. Sigh.
+
+NAS-specific:
+
+* Entware to get unzip
+* Permissions & locations are tricky, root fs is tiny, so need to provide a linked /usr/local/MATLAB and make sure to run as a user -- who in turn needs to be given permissions
+* Failed installs leave about 1GB in /tmp, so they need to be cleaned before trying again
+* Lack of a GUI is an issue. Run install with -silent -agreeToLicense yes
+* Need to specify the runtime path when you launch the .sh runfile
+* the GUI module may fail (from the runtime). Just move it out of the path
+
