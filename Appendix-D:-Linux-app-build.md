@@ -9,4 +9,5 @@ NAS-specific:
 * Lack of a GUI is an issue. Run install with -silent -agreeToLicense yes
 * Need to specify the runtime path when you launch the .sh runfile
 * the GUI module may fail (from the runtime). Just move it out of the path
+* No GUI & small tmp so: ./MyAppInstaller_web.install -mode silent -agreeToLicense yes -tmpdir /volume1/isetonline/tmp
 
