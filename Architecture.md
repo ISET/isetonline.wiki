@@ -16,7 +16,12 @@ Currently isetonline uses a multi-tier architecture:
 * The user can also see the effects of bracket and burst capture.
 * The user can also show/hide the results of YOLOv4 on the various sensor images.
 * The user can also download the raw OI data, sensor info, or sensorImage data
+### oi2sensor Compute framework
+* Using an app built with the Express framework, user access pre-compiled pieces of ISET code to allow users to experiment
+* The front-end can submit an oi Filename and a sensor object and ask for the backend to compute it
+* The server invokes a pre-compiled Matlab custom function, oi2sensor and writes out the result
+* It then (will) return the output filename
+* Right now, the server runs on a different port from the client. Before production they should be integrated
 ### FUTURE
-* Using Express framework, access pre-compiled pieces of ISET code to allow users to experiment
 * If we need to scale tie in mongodb
 
