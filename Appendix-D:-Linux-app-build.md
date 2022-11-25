@@ -1,6 +1,9 @@
 * Make sure and add /data to the needed files
 * Temperamental about runt efforts, and doesn't tell you what files need cleanup. Sigh.
 
+* Runtime command is a bit sad-looking but is something like: 
+```./run_oi2sensor.sh /usr/local/MATLAB/MATLAB_Runtime/v911/ 'oiFile' /volume1/web/oi/oi_001.mat 'sensorFile' '/usr/Stanford_University/oi2sensor/applicationIMX363 MOD.json'
+```
 NAS-specific:
 
 * Entware to get unzip
