@@ -3,7 +3,7 @@
 
 * Runtime command is a bit sad-looking but is something like: 
 ```
-./run_oi2sensor.sh /usr/local/MATLAB/MATLAB_Runtime/v911/ 'oiFile' /volume1/web/oi/oi_001.mat 'sensorFile' '/usr/Stanford_University/oi2sensor/applicationIMX363 MOD.json'
+./run_oi2sensor.sh /usr/local/MATLAB/MATLAB_Runtime/v911/ '\'oiFile\'' /volume1/web/oi/oi_001.mat '\'sensorFile\'' '/usr/Stanford_University/oi2sensor/applicationIMX363 MOD.json'
 ```
 NAS-specific:
 
