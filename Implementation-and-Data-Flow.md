@@ -8,12 +8,12 @@ As an example of how ISETOnline can be used in a real-world project -- from begi
 
 * The result was a set of 32-channel HDR files in EXR format that contained the radiance from a specific type of lighting and a depth map. Since we can add light together, it was then possible to combine the EXR files for each scene using a set of weights -- simulating various types of lighting. When run, each scenario resulted in 2942 output ISET format scene objects. Initially this was performed manually, but can now be driven by a parameterized script using the ISETOnline datastore (**t_makeScenesFromRenders.m**).
 
-## At this point, the metadata including scene information, pointers to assets, and ground truth object location were stored in ISETOnline for convenient retrieval and analysis. 
+### At this point, the metadata including scene information, pointers to assets, and ground truth object location were stored in ISETOnline for convenient retrieval and analysis. 
 
-## As an initial example analysis the ISET scenes were imaged using two different sensors and three different image capture methods (simple auto-exposure, burst, and bracketed). Each version of each image (which we call a sensorImage) was run through YOLOv4, with the results being stored for comparison to ground truth. By default, scenario results are not stored in the database, to help ensure only data of interest is kept. Instead, when a researcher decides that a scenario and its results are worth preserving, they can call ********.
+### As an initial example analysis the ISET scenes were imaged using two different sensors and three different image capture methods (simple auto-exposure, burst, and bracketed). Each version of each image (which we call a sensorImage) was run through YOLOv4, with the results being stored for comparison to ground truth. By default, scenario results are not stored in the database, to help ensure only data of interest is kept. Instead, when a researcher decides that a scenario and its results are worth preserving, they can call ********.
 
-## As a way to allow easier access and provide a visual comparison of the results, the database was used to populate a set of object and metadata files in JSON format, using Matlab scripts from ISETOnline (**prepData.m**).
+### As a way to allow easier access and provide a visual comparison of the results, the database was used to populate a set of object and metadata files in JSON format, using Matlab scripts from ISETOnline (**prepData.m**).
 
-## NOTE: While not necessary, we have also adopted a more-uniform file system structure convention, with assets and other generally useful data stored at a high level, with Project specific data stored per project. Within that, Recipes, EXRScenes, and ISETScenes are all filed separately. Scenarios each get their own sub-folder for convenience and to avoid folders becoming hard to navigate.
+### NOTE: While not necessary, we have also adopted a more-uniform file system structure convention, with assets and other generally useful data stored at a high level, with Project specific data stored per project. Within that, Recipes, EXRScenes, and ISETScenes are all filed separately. Scenarios each get their own sub-folder for convenience and to avoid folders becoming hard to navigate.
 
 ...
