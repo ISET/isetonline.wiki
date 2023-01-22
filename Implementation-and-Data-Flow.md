@@ -10,7 +10,7 @@ As an example of how ISETOnline can be used in a real-world project -- from begi
 
 ### Ground truth information was retrieved from the .EXR file data already stored in the database using **gtGetFromScene.m**. At this point, the metadata including scene information, pointers to assets, and ground truth object location were stored in ISETOnline for convenient retrieval and analysis. 
 
-### As an initial example analysis the ISET scenes were imaged using two different sensors and three different image capture methods (simple auto-exposure, burst, and bracketed). Each version of each image (which we call a sensorImage) was run through YOLOv4, with the results being stored for comparison to ground truth. By default, scenario results are not stored in the database, to help ensure only data of interest is kept. Instead, when a researcher decides that a scenario and its results are worth preserving, they can call ********.
+### As an initial example analysis the ISET scenes were imaged using two different sensors and three different image capture methods (simple auto-exposure, burst, and bracketed). Each version of each image (which we call a sensorImage) was run through YOLOv4 (**doYOLO.m**), with the results being stored for comparison to ground truth. By default, scenario results are not stored in the database, to help ensure only data of interest is kept. Instead, when a researcher decides that a scenario and its results are worth preserving, they can call ********.
 
 ### As a way to allow easier access and provide a visual comparison of the results, the database was used to populate a set of object and metadata files in JSON format, using Matlab scripts from ISETOnline (**prepData.m**).
 
