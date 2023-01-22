@@ -1,5 +1,7 @@
 Currently isetonline uses a multi-tier architecture:
 
+< Below notes are from original design for OIs. Needs an update. >
+
 ### MATLAB code to create the needed data
 * prepdata.m enumerates desired OI and Sensor files, using isetcam to create sensorImages of each pair
 * sensor parameters such as shutter time are chosen (plenty of room for experimentation)
