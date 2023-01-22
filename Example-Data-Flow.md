@@ -1,0 +1,7 @@
+As an example of how ISETOnline can be used in a real-world project -- from beginning to end -- here is the data and computational flow we have implemented for our collaboration with Ford Motor Company on creating metric scenes for use in evaluating cameras for object detection performance and creating an extensive library of realistic synthetic scenes and measuring how a variety of sensors perform under different lighting and different image capture strategies.
+
+* 2942 different scenes were created using assets created in Blender, roads created with RoadRunner, traffic created with SUMO, and object placement done using custom scripts. Each scene was transformed into a PBRT-v4 recipe, so it could be realistically render.
+
+* Each scene was then rendered several times on a high-performance compute cluster, using 31 wavelengths (400nm-700nm). Specifically, separate renders were performed for the scene's natural light (via generated skymaps based on time of day and location), street lamps for night time scenes, headlights for night time scenes, and other light sources.
+
+* The result was a set of 32-channel HDR files in EXR format that contained the radiance from a specific type of lighting and a depth map. Since we can add light together, it was then possible to combine the EXR files for each scene using a set of weights -- simulating various types of lighting. When run, each scenario resulted in 2942 output ISET format scene objects.
