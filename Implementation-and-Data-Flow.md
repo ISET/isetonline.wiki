@@ -16,7 +16,7 @@ As an example of how ISETOnline can be used in a real-world project -- from begi
 
 * As a way to allow easier access and provide a visual comparison of the results, the database was used to populate a set of object and metadata files in JSON format, using Matlab scripts from ISETOnline (**prepData.m**).
 
-* As a baseline for running future scenarios, Recipes, EXR renders, and ISET Scenes all have their data stored and cross-referenced in our database (** s_storeAutoSceneRecipe, s_storeAutoSceneEXRData, and s_storeAutoSceneISETData**).
+* As a baseline for running future scenarios, Recipes, EXR renders, and ISET Scenes all have their data stored and cross-referenced in our database (**s_storeAutoSceneRecipe, s_storeAutoSceneEXRData, and s_storeAutoSceneISETData**).
 
 * NOTE: While not necessary, we have also adopted a more-uniform file system structure convention, with assets and other generally useful data stored at a high level, with Project specific data stored per project. Within that, Recipes, EXRScenes, and ISETScenes are all filed separately. Scenarios each get their own sub-folder for convenience and to avoid folders becoming hard to navigate.
 
