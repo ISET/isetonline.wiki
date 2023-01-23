@@ -4,7 +4,7 @@ As an example of how ISETOnline can be used in a real-world project -- from begi
 
 * A mongoDB database was created on a network server, with keyed collections for our major object types. A Matlab class (**@idb**) was written to wrap basic database functionality in Matlab scripts that are part of ISETOnline. The database location and login information can be specified using Matlab prefs in a 'db' group. The function **isetdb()** provides a simple, persistent, connection to the current default.
 
-* 2942 different scenes had already been created using assets created in Blender, roads created with RoadRunner, traffic created with SUMO, and object placement done using custom scripts. Each scene was transformed into a PBRT-v4 recipe, so it could be realistically rendered. Once we created a datasore, asset information was stored using (**s_storeAutoAssets.m, assetStore.m, s_assetPreview.m**). TBD is storing the recipe information in the database.
+* 2942 different scenes had already been created using assets created in Blender, roads created with RoadRunner, traffic created with SUMO, and object placement done using custom scripts. Each scene was transformed into a PBRT-v4 recipe, so it could be realistically rendered. Once we created a datasore, asset information was stored using (**s_storeAutoAssets.m, assetStore.m, s_assetPreview.m**). Recipe information is stored using **s_storeAutoSceneRecipes.m**.
 
 * Each scene was then rendered several times on a high-performance compute cluster, using 31 wavelengths (400nm-700nm). Specifically, separate renders were performed for the scene's natural light (via generated skymaps based on time of day and location), street lamps for night time scenes, headlights for night time scenes, and other light sources. 
 
