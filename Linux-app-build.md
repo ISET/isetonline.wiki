@@ -1,3 +1,11 @@
+
+
+
+
+
+Description (rough) of how to build the compiled oi2sensor Matlab binary for performing runtime processing as a web backend.
+
+
 * Make sure and add /data to the needed files
 * Temperamental about runt efforts, and doesn't tell you what files need cleanup. Sigh.
 
