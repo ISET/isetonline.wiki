@@ -1,5 +1,7 @@
+Current collection list
 ```
-iset> show collections
+iset> 
+show collections
 assetsPBRT
 autoScenesEXR
 autoScenesISET
