@@ -1,4 +1,4 @@
-The web user interface for ISETOnline is written in Javascript, using the React framework to provide additional functionality. The code is all in this repo, and can be conveniently edited using Visual Studio Code.
+The web user interface for ISETOnline is written in Javascript, using the React framework to provide additional functionality. The code is all in this repo, and can be conveniently edited using Visual Studio Code on most platforms.
 
 Ag-grid is used to provide the client-side grid functionality, along with several other packages.
 
