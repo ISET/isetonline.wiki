@@ -22,7 +22,7 @@ Instead, when a researcher decides that a scenario and its results are worth pre
 
 * As a baseline for running future scenarios, Recipes, EXR renders, and ISET Scenes all have their data stored and cross-referenced in our database (**s_storeAutoSceneRecipe, s_storeAutoSceneEXRData, and s_storeAutoSceneISETData**).
 
-* Once scenario support was added, we were easily able to run alternative lighting scenarios (daytime lighting, for example) -- using **t_makeScenesFromRenders.m and ol_dataPrep.m**. The results were then added to the ISETOnline web site.
+* Once scenario support was added, we were easily able to run alternative lighting scenarios (daytime lighting, for example) -- using **t_makeScenesFromRenders.m and ol_dataPrep.m**. The results were then added to the ISETOnline web site and the scenario stored in ISETdb for future reference.
 
 * NOTE: While not necessary, we have also adopted a more-uniform file system structure convention, with assets and other generally useful data stored at a high level, with Project specific data stored per project. Within that, Recipes, EXRScenes, and ISETScenes are all filed separately. Scenarios each get their own sub-folder for convenience and to avoid folders becoming hard to navigate.
 
