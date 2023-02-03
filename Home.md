@@ -5,6 +5,8 @@ ISETOnline is deigned to achieve these goals:
 
 * Provide the Matlab code needed to augment the ISET family of libraries by allowing them convenient access to the repository.
 
+* Specifically, augment ISETAuto with a full suite of tools to create, manage, store, and access EXRScenes, ISETScenes, Lighting Scenarios, and Sensor Images -- including creating a website to access and work with them that doesn't require MATLAB or Python.
+
 * Provide a useful portal into ISET's data, assets, results, and other resources to the broader research community.
     (Currently this consists of a middleware tier written node.js, coupled with a front-end written in React for Javascript).
     (Both layers are part of the ISETOnline repo, assisted by Matlab scripts also found in the ISETOnline repo).
