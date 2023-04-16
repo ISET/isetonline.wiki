@@ -4,5 +4,5 @@ Ag-grid is used to provide the client-side grid functionality, along with severa
 
 npm is used to manage the packages, create a test server (npm start) and build a static website for deployment (npm run build).
 
-All the code and packages have been tested under Windows 10, Windows 11, and Ubuntu 20.04. 
+All the code and packages have been tested under Windows 10, Windows 11, Ubuntu 20.04, and Ubuntu 22.04. 
 
